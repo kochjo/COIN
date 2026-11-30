@@ -1,0 +1,10 @@
+__pycache__/
+*.err
+*.out
+metadata*/
+experiment_data
+.vscode
+__pycache__
+results/
+*.egg-info/
+.DS_Store

@@ -1,0 +1,21 @@
+# On Apple Silicon, switch the BLAS to Accelerate after creating the env:
+#   conda install -n const-tableak "libblas=*=*accelerate"
+name: const-tableak
+channels:
+  - conda-forge
+dependencies:
+  - python=3.14.4
+  - pytorch=2.10.0
+  - numpy=2.4.5
+  - pandas=3.0.3
+  - scipy=1.17.1
+  - scikit-learn=1.8.0
+  - attrs
+  - matplotlib
+  - seaborn
+  - jupyterlab
+  - ipywidgets
+  - ipykernel
+  - pip
+  - pip:
+      - tabm==0.0.3
